@@ -24,7 +24,8 @@ Historial (verde, rojo, verde):
 
 ## Comic
 
-comic:
-![](comic/comic_3_1.png)
 
-![](comic/comic_3_2.png)
+![](comic/Comic3_AUY1102_Pagina1.png)
+
+
+![](comic/Comic3_AUY1102_Pagina2.png)
