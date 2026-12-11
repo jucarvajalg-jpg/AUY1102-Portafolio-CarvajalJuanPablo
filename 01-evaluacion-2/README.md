@@ -1,4 +1,8 @@
 # AUY1102-Portafolio-CarvajalJuanPablo
+Escribí pruebas unitarias para AUY1102-Pipeline y encontré una validación de fechas invertida.
+Las pruebas fallaron, corregí el error y pasaron a verde.
+Como complemento, incluyo las pruebas con pytest de BiblioTech.
+
 # Práctica 1: Evaluación 2 (pruebas unitarias)
 
 Esta práctica reúne dos trabajos de pruebas unitarias.
