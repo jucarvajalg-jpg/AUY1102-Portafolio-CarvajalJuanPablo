@@ -2,7 +2,7 @@
 
 ## Qué hice
 
-En pareja con Juan Pablo Carvajal armamos un pipeline de GitHub Actions para el "Servicio de reservas del laboratorio", una página web con una calculadora en Python como código de prueba.
+En pareja con Mario Guaquiante armamos un pipeline de GitHub Actions para el "Servicio de reservas del laboratorio", una página web con una calculadora en Python como código de prueba.
 El pipeline tiene tres jobs: `pruebas` con pytest, `seguridad` con CodeQL (`security-extended`) y `despliegue`, que publica la carpeta `site` en GitHub Pages y deja un registro DORA con la hora del commit y la de publicación.
 Completamos los dos TODO de la pauta. Agregamos el evento `pull_request` para `main` y usamos `needs: [pruebas, seguridad]`, así el despliegue solo parte si las pruebas y el análisis terminan bien.
 Las dos primeras ejecuciones fallaron sin correr ningún job: la clave `despliegue:` quedó repetida dentro del propio job y el YAML no era válido. Al quitar la línea duplicada, el pipeline quedó en verde.
@@ -27,7 +27,7 @@ Después publicamos la versión 2 en la rama `feature/version-2`, introdujimos u
 | [`codigo/calculadora.py`](evidencias/codigo/calculadora.py) · [`codigo/test_calculadora.py`](evidencias/codigo/test_calculadora.py) | El código probado y sus 5 pruebas |
 | [`codigo/requirements.txt`](evidencias/codigo/requirements.txt) | Dependencias antiguas a propósito, para que Dependabot las detecte |
 | [`codigo/site/index.html`](evidencias/codigo/site/index.html) | La página publicada (versión 2) |
-| [`EP3-informe-pipeline.pdf`](evidencias/EP3-informe-pipeline.pdf) | El informe entregado en la evaluación |
+| [`EP3-informe-pipeline.pdf`](evidencias/EP3_Carvajal_Juan_Guaquinte_Mario.pdf) | El informe entregado en la evaluación |
 
 ### Historial de ejecuciones
 
