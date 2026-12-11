@@ -13,9 +13,9 @@ Corregí el error quitando un `!` en `checkDateIsValue` y las pruebas pasaron de
 - Rama: `practica/01-pruebas-date`
 - Archivos: `BirthDate.ts`, `isBeforeThisDate.test.ts` y `date-value-object.ts` (corregido) en `evidencias/`.
 
-![Tests en rojo](01-evaluacion-2/evidencias/captura-rojo_1.png)
-![Tests en rojo](01-evaluacion-2/evidencias/captura-rojo_2.png)
-![Tests en verde](01-evaluacion-2/evidencias/captura-verde.png)
+![Tests en rojo](evidencias/captura-rojo_1.png)
+![Tests en rojo](evidencias/captura-rojo_2.png)
+![Tests en verde](evidencias/captura-verde.png)
 
 ## 2. Evidencia complementaria: BiblioTech (Evaluación Parcial 2)
 
@@ -25,8 +25,8 @@ tras las correcciones pasan las 29.
 - Repositorio: https://github.com/jucarvajalg-jpg/auy1102-ep2-Carvajal-Guaquiante
 - Archivos de prueba y capturas en `evidencias/bibliotech/`.
 
-![BiblioTech en rojo](01-evaluacion-2/evidencias/bibliotech/Captura_A_rojo.png)
-![BiblioTech en verde](01-evaluacion-2/evidencias/bibliotech/Captura_B_verde.png)
+![BiblioTech en rojo](evidencias/bibliotech/Captura_A_rojo.png)
+![BiblioTech en verde](evidencias/bibliotech/Captura_B_verde.png)
 
 ## Cómic
 
