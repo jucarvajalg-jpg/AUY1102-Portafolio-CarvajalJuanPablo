@@ -30,4 +30,7 @@ tras las correcciones pasan las 29.
 
 ## Cómic
 
-El cómic está en la carpeta `comic/`.
+
+![](comic/comic_1.png)
+
+![](comic/comic_1_2.png)
