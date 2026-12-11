@@ -1,0 +1,7 @@
+ejecucion,fecha,commit,resultado,primer_commit_del_cambio,publicacion_aprox,lead_time_min
+1,2026-11-27,7275a6b,fallo,,,
+2,2026-11-27,5dbdbc2,fallo,,,
+3,2026-11-27,d73a05e,desplegado,13:31:56,13:33:23,1.5
+7,2026-11-27,5d013f0,desplegado,13:56:04,14:18:07,22.1
+10,2026-12-10,8621ae5,desplegado,15:07:18,21:04:03,356.8
+12,2026-12-10,cc1be82,desplegado,21:04:53,21:07:31,2.6
