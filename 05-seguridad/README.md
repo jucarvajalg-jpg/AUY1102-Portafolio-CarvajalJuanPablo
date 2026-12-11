@@ -15,4 +15,17 @@ CodeQL (`security-extended`) y Secret scanning no muestran alertas. Además acti
 Cómic generado con ayuda de IA (Claude) usando capturas reales.
 
 ## Evidencias
-[Capturas](evidencias/capturas/)
+
+![](evidencias/capturas/01-dependabot-config.png)
+
+![](evidencias/capturas/01b-secret-protection.png)
+
+![](evidencias/capturas/02-codeql.png)
+
+![](evidencias/capturas/03-alertas.png)
+
+![](evidencias/capturas/04-detalle-alerta.png)
+
+![](evidencias/capturas/05-correccion.png)
+
+![](evidencias/capturas/06-secret-scanning.png)
